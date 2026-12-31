@@ -9,7 +9,7 @@
 <p align="center">
   <img src="images/trial-run-out-of-the-oven.jpeg" width="440" alt="The finished pie in its tray, cinnamon-sugar crust, still warm" />
   <br/>
-  <em>🧪 Trial run number one — out of the oven at 23:44, 25 July 2026, cooked with <strong>Chef Allene</strong>.</em>
+  <em>🧪 Trial run number one — out of the oven at 23:44, 25 July 2026.</em>
 </p>
 
 ---
@@ -30,7 +30,7 @@
 
 > 🌾 **About the flour:** Mom measures in cups and counts each one as ~250 g, so her "4 cups" is the **1 kg** on the scale — go by the weight. Watch the dough too: it should come together soft and only *slightly* sticky. If your flour already contains baking powder (self-rising), **skip the soda.**
 
-> 🧀 **About the cheese — this is a *cheese dough*.** The cheese isn't a filling; it's ~~rubbed into the flour~~ **mixed into the dough** to build the dough itself, which is what makes this pie so tender. (See **Chef Allene's correction** at step 2 — she was right, and the wording has been fixed everywhere.) The original uses **tvorog** (Ukrainian *сир*) — a fresh, soft, mildly tangy curd cheese, the same family as German **Quark**. Don't have it? **Ricotta works great.** Full sourcing and substitutes (including where to find it in Chile 🇨🇱) are in the **🧀 The Cheese** section just below.
+> 🧀 **About the cheese — this is a *cheese dough*.** The cheese isn't a filling; it's **mixed into the dough** to build the dough itself, which is what makes this pie so tender. The original uses **tvorog** (Ukrainian *сир*) — a fresh, soft, mildly tangy curd cheese, the same family as German **Quark**. Don't have it? **Ricotta works great.** Full sourcing and substitutes (including where to find it in Chile 🇨🇱) are in the **🧀 The Cheese** section just below.
 
 ### For the filling
 | | Ingredient | Amount |
@@ -80,11 +80,9 @@
 
 1. **🌾 Mix the dry base.** Combine the flour with the salt (and the 1 tsp soda *only* if your flour has no baking powder). Stir well.
 
-2. **🧀 ~~Rub in the cheese.~~ Mix in the cheese.** Add the 500 g of cheese and ~~rub it into the flour~~ **mix it into the dough** with your hands until you get an even, crumbly mass.
+2. **🧀 Mix in the cheese.** Add the 500 g of cheese and **mix it into the dough** with your hands until you get an even, crumbly mass.
 
-   > 🧑‍🍳 **Chef Allene says that's incorrect.** On the trial run (25 July 2026) she stopped me mid-step: you don't ~~rub it into the flour~~ — you **mix it into the dough.** You can't rub anything *into* flour. Flour just sits there being flour. (And yes, "rubbing in" is a real pastry term — for cold *butter*. Wet curd cheese is not butter.) Mom's recipe, Allene's terminology, and the terminology wins.
-   >
-   > *Full disclosure: Chef Allene showed up for exactly one trial run, overruled a family recipe inside ten minutes with the calm of someone who has clearly done this before, and still had the pie out of the oven by 23:44. Consultant to this tutorial — permanently, if she'll take the job.* 💛
+   > 🧀 **Mix, don't rub.** "Rubbing in" is a real pastry term, but it's for cold *butter*. Wet curd cheese is not butter, so it gets mixed into the dough.
 
 3. **🥚 Beat eggs and sugar.** In a separate bowl, beat the 5 eggs with the sugar until light and fluffy — a blender or mixer is perfect here. Add the vanilla and beat again.
 
@@ -134,7 +132,6 @@
 - Don't make a double batch — a lot of dough is hard to work with.
 - Vanilla: 1 teaspoon of the liquid kind, or 1 packet of vanilla sugar.
 - **And send Mom a photo of the finished pie.** 📸 ✅ Done — trial run one, 25 July 2026, photographed and above.
-- Terminology reviewed and corrected on site by **Chef Allene.** The dough gets *mixed*, thank you.
 
 ---
 
